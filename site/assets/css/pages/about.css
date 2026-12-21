@@ -83,7 +83,7 @@
 
 /* ---------------------------------------------------------------- timeline */
 .timeline { margin-bottom: min(10.416vw, 200px); }
-.timeline__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px 20px; }
+.timeline__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 20px; }
 .timeline__item { position: relative; display: flex; flex-direction: column; align-items: flex-start; padding: 22px 8% 0 0; }
 .timeline__line { position: absolute; top: 0; left: 0; right: 0; height: 1px; background: var(--line-strong); transform-origin: left; }
 .timeline__index { font-size: 13px; letter-spacing: 0.06em; color: var(--sage-ink); }

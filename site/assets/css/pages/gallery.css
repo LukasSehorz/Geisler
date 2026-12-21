@@ -345,3 +345,6 @@ body.header-hidden .gfilter { top: 14px; }
   .lightbox__alt { font-size: 14px; }
   .lightbox__cat { font-size: 11px; }
 }
+
+/* Fotos ohne Beschriftung (Kundenwunsch) */
+.gitem__caption, .lightbox__caption { display: none !important; }

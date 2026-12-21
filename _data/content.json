@@ -1,28 +1,18 @@
 {
  "home": {
   "hero_title_html": "Ihr Garten ist unsere <em>Leidenschaft</em>.",
-  "hero_text": "Seit 1981 planen, bauen und pflegen wir private Gärten in Eschau und der Region. Mit Meisterhand, einem eingespielten Team und dem Blick für das, was bleibt – Orte im Freien, an denen Sie gerne ankommen.",
+  "hero_text": "Wir planen, bauen und pflegen private Gärten in Eschau und der Region. Mit Meisterhand, einem eingespielten Team und dem Blick für das, was bleibt – Orte im Freien, an denen Sie gerne ankommen.",
   "about_title_html": "Über<br><em>uns</em>",
   "about_paragraphs": [
    "Als Meister- und Ausbildungsbetrieb im Garten- und Landschaftsbau widmen wir uns vor allem privaten Gärten. Planung, Neu- und Umgestaltung sowie die Pflege Ihrer Anlage liegen bei uns in einer Hand.",
-   "Wolfgang Geißler gründete den Betrieb 1981 in Eschau. Seit 2017 führen ihn Stefan Opolka und Stefan Weis, beide lange Jahre Teil des Teams – mit derselben Sorgfalt und einem modernen Maschinenpark im Rücken."
+   "Stefan Opolka und Stefan Weis führen den Betrieb gemeinsam – mit Sorgfalt im Detail und einem modernen Maschinenpark im Rücken."
   ],
   "about_cta": "Mehr über uns erfahren",
   "badges": [
    {
-    "top": "Gegründet",
-    "main": "1981",
-    "bottom": "in Eschau"
-   },
-   {
     "top": "Meisterbetrieb",
     "main": "GaLaBau",
     "bottom": "und Ausbildungsbetrieb"
-   },
-   {
-    "top": "Inhabergeführt seit",
-    "main": "2017",
-    "bottom": "Opolka & Weis"
    }
   ],
   "services_title_html": "Unsere <em>Dienstleistungen</em>",
@@ -47,8 +37,6 @@
    "text": "Unser Betrieb liegt in Eschau im Spessart. Von hier aus gestalten wir private Gärten im Landkreis Miltenberg, in Stadt und Landkreis Aschaffenburg sowie am Untermain – mit kurzen Wegen, persönlicher Betreuung und einem Team, das die Region kennt.",
    "cta": "Anfrage stellen"
   },
-  "references_title_html": "Unsere <em>Gärten</em>",
-  "references_cta": "Alle Referenzen",
   "wish": {
    "title_html": "Ihr<br><em>Wunschgarten</em>?",
    "paragraphs": [
@@ -680,29 +668,11 @@
  },
  "about": {
   "hero_title_html": "Über <em>uns</em>",
-  "hero_text": "Seit 1981 gestalten wir Gärten in Eschau und der Region – als Meister- und Ausbildungsbetrieb mit eingespieltem Team, modernem Maschinenpark und einer Leidenschaft für private Gärten.",
-  "story_title_html": "Eine Geschichte aus <em>Eschau</em>",
+  "hero_text": "Wir gestalten Gärten in Eschau und der Region – als Meister- und Ausbildungsbetrieb mit eingespieltem Team, modernem Maschinenpark und einer Leidenschaft für private Gärten.",
+  "story_title_html": "Zu Hause in <em>Eschau</em>",
   "story_paragraphs": [
-   "Wolfgang Geißler gründete den Betrieb im Jahr 1981 in Eschau. Auf die Erfahrung aus dieser langen Zeit greifen wir bis heute zurück – ebenso wie auf den Anspruch, jeden Garten mit Sorgfalt zu behandeln.",
-   "Seit 2017 führen Stefan Opolka und Stefan Weis das Unternehmen. Beide waren zuvor lange Jahre Mitarbeiter des Betriebs und kennen seine Arbeitsweise aus erster Hand. Heute sorgen sie gemeinsam mit ihrem Team für Ihren Wohlfühlgarten.",
+   "Stefan Opolka und Stefan Weis führen das Unternehmen gemeinsam. Mit ihren Mitarbeitern sorgen sie für Ihren Wohlfühlgarten – mit dem Anspruch, jeden Garten mit Sorgfalt zu behandeln.",
    "Unser Schwerpunkt liegt auf privaten Gärten: Planung, Neu- und Umgestaltung sowie Pflege. Unterstützt von einem modernen Maschinenpark setzen wir auch große, anspruchsvolle Projekte vollständig mit unserer eigenen Firma um."
-  ],
-  "timeline": [
-   {
-    "year": "1981",
-    "title": "Die Gründung",
-    "text": "Wolfgang Geißler gründet den Betrieb für Garten- und Landschaftsbau in Eschau."
-   },
-   {
-    "year": "2017",
-    "title": "Neue Inhaber",
-    "text": "Die langjährigen Mitarbeiter Stefan Opolka und Stefan Weis übernehmen das Unternehmen und führen es gemeinsam weiter."
-   },
-   {
-    "year": "Heute",
-    "title": "Ein eingespieltes Team",
-    "text": "Meister, Vorarbeiter, Facharbeiter und Auszubildende gestalten mit modernem Maschinenpark private Gärten – geplant, gebaut und gepflegt aus einer Hand."
-   }
   ],
   "values_title_html": "Wofür wir <em>stehen</em>",
   "values": [
@@ -728,64 +698,20 @@
    {
     "name": "Stefan Weis",
     "role": "Geschäftsführer · Gärtnermeister",
-    "text": "Stefan Weis ist Gärtnermeister und führt den Betrieb seit 2017 gemeinsam mit Stefan Opolka. Zuvor war er lange Jahre Mitarbeiter des Unternehmens.",
+    "text": "Stefan Weis ist Gärtnermeister und führt den Betrieb gemeinsam mit Stefan Opolka.",
     "phone": "0151 / 222 68 207"
    },
    {
     "name": "Stefan Opolka",
     "role": "Geschäftsführer · Bauleiter",
-    "text": "Stefan Opolka ist Bauleiter und seit 2017 gemeinsam mit Stefan Weis Inhaber des Betriebs. Auch er gehörte zuvor lange Jahre zum Team.",
+    "text": "Stefan Opolka ist Bauleiter und gemeinsam mit Stefan Weis Inhaber des Betriebs.",
     "phone": "0160 / 947 66 935"
-   }
-  ],
-  "team_title_html": "Unser <em>Team</em>",
-  "team_intro": "Hinter jedem Garten stehen Menschen, die ihr Handwerk verstehen. Unser Team vereint Meisterwissen, die Erfahrung von Vorarbeitern und Facharbeitern und den Nachwuchs, den wir selbst ausbilden.",
-  "team": [
-   {
-    "name": "Vorname Nachname",
-    "role": "Landschaftsgärtnermeister"
-   },
-   {
-    "name": "Vorname Nachname",
-    "role": "Galabau-Vorarbeiter"
-   },
-   {
-    "name": "Vorname Nachname",
-    "role": "Galabau-Vorarbeiter"
-   },
-   {
-    "name": "Vorname Nachname",
-    "role": "Galabau-Vorarbeiter"
-   },
-   {
-    "name": "Vorname Nachname",
-    "role": "Facharbeiter"
-   },
-   {
-    "name": "Vorname Nachname",
-    "role": "Facharbeiter"
-   },
-   {
-    "name": "Vorname Nachname",
-    "role": "Facharbeiter"
-   },
-   {
-    "name": "Vorname Nachname",
-    "role": "Auszubildender"
-   },
-   {
-    "name": "Vorname Nachname",
-    "role": "Auszubildender"
-   },
-   {
-    "name": "Vorname Nachname",
-    "role": "Aushilfe"
    }
   ],
   "machines_title_html": "Unser <em>Maschinenpark</em>",
   "machines_text": "Ein moderner Maschinenpark unterstützt unser Team bei jedem Projekt. So führen wir Erd-, Aushub- und Planierarbeiten schnell und effektiv aus und können auch große, anspruchsvolle Vorhaben vollständig selbst bewältigen.",
   "seo_title": "Über uns | Gartengestaltung Geißler Eschau",
-  "seo_description": "Seit 1981 Garten- und Landschaftsbau in Eschau: Lernen Sie die Inhaber Stefan Opolka und Stefan Weis, unser Team und unseren Maschinenpark kennen."
+  "seo_description": "Garten- und Landschaftsbau in Eschau: Lernen Sie die Inhaber Stefan Opolka und Stefan Weis und unseren Maschinenpark kennen."
  },
  "career": {
   "title_html": "Landschaftsgärtner/in<br><em>gesucht</em>",
@@ -836,36 +762,16 @@
    "mauerbau": "Hangbefestigung & Mauerbau",
    "sichtschutz": "Sichtschutz & Zäune",
    "treppen": "Treppenanlagen",
-   "gaerten": "Unsere Gärten",
+   "gaerten": "Gartenanlagen",
    "smartgarden": "Smart Garden",
    "baustelle": "Auf der Baustelle"
   },
   "seo_title": "Galerie | Gartengestaltung Geißler Eschau",
   "seo_description": "Bilder unserer Arbeiten: Bepflanzungen, Beläge, Wasser im Garten, Dachbegrünung, Mauerbau, Sichtschutz und Treppen von Gartengestaltung Geißler, Eschau."
  },
- "projects": [
-  {
-   "slug": "schoener-naturgarten",
-   "title": "Schöner Naturgarten",
-   "text": "Das Ehepaar wünschte sich eine komplette Neugestaltung der Außenanlage. Als Farbkonzept für die Materialwahl fiel die Entscheidung auf Muschelkalk, der den Stil des Hauses wunderbar widerspiegelt. Der großzügige Eingangsbereich wurde im selben Farbton gepflastert und leitet direkt zur Terrasse hin. Vor dem Haus sind Stellplätze sowie eine schöne Bepflanzung entstanden. Rund um die Terrasse wurde ein pflegeleichtes Kiesbeet mit abgemagertem Pflanzsubstrat und Lavasplitt angelegt. Über das Pflanzbeet hinweg kann der Blick über das Grundstück schweifen: Ein Altbestand an großen Bäumen und der angrenzende Mühlbach bilden hier eine wunderbare Kulisse.",
-   "short": "Komplette Neugestaltung in Muschelkalk – mit Kiesbeet, Stellplätzen und Blick auf alte Bäume und den Mühlbach."
-  },
-  {
-   "slug": "moderner-garten-in-der-stadt",
-   "title": "Moderner Garten in der Stadt",
-   "text": "Hier entstand eine modern gestaltete Terrasse über zwei Ebenen, verbunden durch eine maßangefertigte Treppe in L-Form. Von hier aus fällt der Blick auf die Feuerstelle: Der Kreis wurde mit Basaltpflaster und einem Granit-Zweizeiler gepflastert, die Feuerstelle selbst ist von Granitpalisaden umgeben. Eine üppige Bepflanzung rahmt den gesamten Sitzbereich ein und sorgt das ganze Jahr über für eine abwechslungsreiche Blütenvielfalt. Zur Straße hin bilden Gabionenkörbe einen Sicht- und Windschutz. Am Abend sorgt die integrierte Beleuchtung für ein romantisches Ambiente und schöne Grillabende im eigenen Garten.",
-   "short": "Terrasse auf zwei Ebenen mit L-förmiger Treppe, Feuerstelle aus Basalt und Granit, Gabionen und integrierter Beleuchtung."
-  },
-  {
-   "slug": "kleiner-terrassengarten",
-   "title": "Kleiner Terrassengarten zum Entspannen",
-   "text": "Das Ehepaar wünschte sich eine pflegeleichte Außenanlage und möglichst viel Raumgewinn auf dem kleinen Grundstück. Auf Pflanzen sollte dennoch nicht verzichtet werden, und auch das Element Wasser sollte eine Rolle im Garten spielen. Um Platz zu gewinnen, wurde das Wasserspiel in die Mauer integriert, welche die Böschung dahinter abfängt. Ein Kiesbeet aus gelbem Quarzit mit immergrünen Formgehölzen und Stauden schafft einen fließenden Übergang. Ein Pflasterstreifen umrahmt das Holzdeck und sorgt für ein wunderbar stimmiges Gesamtbild der Außenanlage.",
-   "short": "Pflegeleicht und platzsparend: ein Wasserspiel in der Stützmauer, ein Kiesbeet aus gelbem Quarzit und ein gerahmtes Holzdeck."
-  }
- ],
  "home_seo": {
   "seo_title": "Gartengestaltung Geißler – Garten- und Landschaftsbau in Eschau",
-  "seo_description": "Meister- und Ausbildungsbetrieb im Garten- und Landschaftsbau in Eschau: Planung, Neu- und Umgestaltung sowie Pflege privater Gärten – seit 1981."
+  "seo_description": "Meister- und Ausbildungsbetrieb im Garten- und Landschaftsbau in Eschau: Planung, Neu- und Umgestaltung sowie Pflege privater Gärten."
  },
  "legal": {
   "impressum_html": "<h2>Angaben gemäß § 5 DDG</h2><p>Gartengestaltung Geißler OHG<br>Elsavastraße 3<br>63863 Eschau</p><h2>Vertreten durch</h2><p>Stefan Opolka und Stefan Weis</p><h2>Kontakt</h2><p>Telefon: 09374 / 2124<br>Telefax: 09374 / 7309<br>E-Mail: info@gartengestaltung-geissler.de</p><h2>Registereintrag</h2><p>Eingetragen im Handelsregister.<br>Registergericht: Aschaffenburg<br>Registernummer: HRA 5753</p><!-- USt-IdNr. ergänzen, falls vorhanden --><h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p>Stefan Opolka und Stefan Weis<br>Elsavastraße 3<br>63863 Eschau</p><h2>EU-Streitschlichtung</h2><p>Die Plattform der Europäischen Kommission zur Online-Streitbeilegung (OS-Plattform) wurde zum 20. Juli 2025 eingestellt. Unsere E-Mail-Adresse finden Sie oben im Impressum.</p><h2>Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2><p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>",

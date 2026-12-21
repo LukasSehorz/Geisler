@@ -3,10 +3,9 @@
 {% set on_smart = page.out.startswith('smart-garden') %}
 {% set on_about = page.out in ('ueber-uns.html', 'karriere.html') %}
 {% set about_links = [
-  ('Unsere Geschichte', 'ueber-uns.html#geschichte', 'gal:galerie_hangsicherung_mauerbau__i9870264be2f2fc77.jpg', (0.5, 0.5)),
-  ('Die Inhaber', 'ueber-uns.html#inhaber', 'gen:owners_composite_portrait.png', (0.5, 0.45)),
-  ('Unser Team', 'ueber-uns.html#team', 'gal:stellenangebote__i16387a75cf17060a.jpg', (0.55, 0.6)),
-  ('Karriere', 'ueber-uns.html#karriere', 'gal:galerie_hangsicherung_mauerbau__i84ca8c988c745380.jpg', (0.5, 0.5)),
+  ('Unser Betrieb', 'ueber-uns.html#geschichte', 'drive:PXL_20231006_095428741.jpg', (0.5, 0.5)),
+  ('Die Inhaber', 'ueber-uns.html#inhaber', 'gal:kontakt_ansprechpartner__i131dd466bceb1b2e.jpg', (0.5, 0.35)),
+  ('Karriere', 'ueber-uns.html#karriere', 'drive:PXL_20260917_111913283.jpg', (0.5, 0.5)),
 ] %}
 <header class="header" data-header>
   <div class="header__inner">
@@ -24,7 +23,7 @@
           <div class="mega">
             <div class="mega__inner mega__inner--compact">
               <div class="mega__intro">
-                <span class="eyebrow mega__anim">Seit 1981 in Eschau</span>
+                <span class="eyebrow mega__anim">Meisterbetrieb in Eschau</span>
                 <a class="mega__title mega__anim" href="{{ url('ueber-uns.html') }}">Über <em>uns</em></a>
                 <p class="p-md mega__text mega__anim">{{ c.about.hero_text }}</p>
                 <a class="cta mega__anim" href="{{ url('ueber-uns.html') }}">Mehr über uns {{ m.icon('arrow') }}</a>
@@ -91,7 +90,6 @@
           </div>
         </li>
 
-        <li class="nav__item"><a class="nav__link{% if page.out == 'galerie.html' %} is-current{% endif %}" href="{{ url('galerie.html') }}">Galerie</a></li>
         <li class="nav__item"><a class="nav__link{% if page.out == 'kontakt.html' %} is-current{% endif %}" href="{{ url('kontakt.html') }}">Kontakt</a></li>
       </ul>
     </nav>
@@ -125,7 +123,6 @@
         {% for s in smart_pages %}<li><a href="{{ url(s.url) }}">{{ s.nav_name or s.name }}</a></li>{% endfor %}
       </ul></div>
     </li>
-    <li class="mobile-menu__item"><a class="mobile-menu__link" href="{{ url('galerie.html') }}">Galerie</a></li>
     <li class="mobile-menu__item"><a class="mobile-menu__link" href="{{ url('kontakt.html') }}">Kontakt</a></li>
   </ul>
   <div class="mobile-menu__contact p-md">

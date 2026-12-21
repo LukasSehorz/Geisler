@@ -26,6 +26,7 @@ IMG_OUT.mkdir(parents=True, exist_ok=True)
 SOURCES = {
     "gen": ROOT / "_gen",
     "gal": ROOT / "_research" / "geissler" / "img",
+    "drive": ROOT / "_research" / "drive_all",
     "site": OUT / "assets" / "img",
 }
 
@@ -136,6 +137,10 @@ def make_env(page):
         return root + p
 
     def asset(p):
+        # Cache-Busting: Version = Inhalts-Hash der Datei, damit Browser nach jeder Änderung neu laden
+        f = ROOT / "site" / "assets" / p.split("?")[0]
+        if f.suffix in (".css", ".js") and f.exists():
+            return root + "assets/" + p + "?v=" + hashlib.md5(f.read_bytes()).hexdigest()[:10]
         return root + "assets/" + p
 
     def pic(src, alt="", ratio=None, focus=(0.5, 0.5), sizes="100vw", cls="", loading="lazy",
@@ -229,7 +234,7 @@ def build():
             nxt = smart_pages[(i + 1) % len(smart_pages)] if smart_pages else None
             smart_tpl = "pages/smart.html" if (templates / "smart.html").exists() else "pages/service.html"
             pages.append(Page(s["url"], smart_tpl, s=s, next_s=nxt, kind="smart", smart_all=smart_pages))
-    for out, tpl in [("galerie.html", "gallery.html"), ("kontakt.html", "contact.html"),
+    for out, tpl in [("kontakt.html", "contact.html"),
                      ("ueber-uns.html", "about.html"), ("karriere.html", "career.html"),
                      ("impressum.html", "legal.html"), ("datenschutz.html", "legal.html")]:
         if (templates / tpl).exists():
