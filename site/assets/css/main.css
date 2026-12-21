@@ -521,6 +521,10 @@ body.menu-open { overflow: hidden; }
   filter: brightness(0.56);
   transform-origin: 50% 50%;
 }
+.hero__slides { position: absolute; inset: 0; transform-origin: 50% 50%; }
+.hero__media .hero__slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1s ease; }
+.hero__media .hero__slide.is-active { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .hero__media .hero__slide { transition: none; } }
 .hero__media::after {
   content: "";
   position: absolute;

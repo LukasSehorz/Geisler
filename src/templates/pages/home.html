@@ -4,7 +4,6 @@
 {% block description %}{{ c.home_seo.seo_description }}{% endblock %}
 {% block body_class %}has-hero page-home{% endblock %}
 {% block head %}
-  <link rel="preload" as="image" href="{{ url(media.home.hero_video.poster) }}">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -16,7 +15,6 @@
     "telephone": "+49 9374 2124",
     "faxNumber": "+49 9374 7309",
     "email": "{{ company.email }}",
-    "foundingDate": "1981",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "{{ company.street }}",
@@ -26,7 +24,6 @@
       "addressCountry": "DE"
     },
     "areaServed": [{% for t in media.home.towns %}"{{ t }}"{% if not loop.last %}, {% endif %}{% endfor %}],
-    "founder": {"@type": "Person", "name": "Wolfgang Geißler"},
     "employee": [
       {"@type": "Person", "name": "Stefan Opolka", "jobTitle": "Geschäftsführer"},
       {"@type": "Person", "name": "Stefan Weis", "jobTitle": "Geschäftsführer"}
@@ -44,12 +41,14 @@
 {# ================================================================ HERO #}
 <section class="hero" data-hero data-cta-trigger="light" data-cta-label="Scrollen und entdecken">
   <div class="hero__media">
-    <video class="hero__video" data-hero-video muted playsinline loop autoplay preload="auto"
-      poster="{{ url(M.hero_video.poster) }}"
-      data-src-desktop="{{ url(M.hero_video.desktop) }}"
-      data-src-tablet="{{ url(M.hero_video.tablet) }}"
-      data-src-mobile="{{ url(M.hero_video.mobile) }}"></video>
-    <script>(function(v){var w=window.innerWidth;v.src=w<700?v.getAttribute('data-src-mobile'):(w<1300?v.getAttribute('data-src-tablet'):v.getAttribute('data-src-desktop'));})(document.currentScript.previousElementSibling);</script>
+    <div class="hero__slides" data-hero-slides>
+      {% for h in M.hero_slides %}
+      <picture class="hero__slide{% if loop.first %} is-active{% endif %}">
+        {{ source(h.src, '(max-width: 700px)', ratio='9/16', focus=h.mobile_focus, widths=(600, 900, 1200)) }}
+        {{ pic(h.src, alt=h.alt, focus=h.focus, sizes='100vw', widths=(1024, 1600, 2200, 2560), priority=loop.first) }}
+      </picture>
+      {% endfor %}
+    </div>
   </div>
   <div class="hero__content">
     <h1 class="title" data-text-reveal>{{ H.hero_title_html|safe }}</h1>
@@ -73,11 +72,6 @@
     </div>
   </a>
   <a class="cta cta--mobile" href="{{ url('ueber-uns.html') }}">{{ H.about_cta }} {{ m.icon('arrow') }}</a>
-</section>
-
-{# ================================================================ BADGES #}
-<section class="badges" aria-label="Unser Betrieb in Zahlen">
-  {% for b in H.badges %}<div class="badge">{{ m.seal(b, loop.index) }}</div>{% endfor %}
 </section>
 
 {# ================================================================ DIENSTLEISTUNGEN #}
@@ -209,50 +203,6 @@
   </div>
 </section>
 
-{# ================================================================ REFERENZEN (cards carousel) #}
-<section class="cards" data-carousel aria-label="Referenzen">
-  <div class="cards__top">
-    <h2 class="heading" data-scrub-reveal>{{ H.references_title_html|safe }}</h2>
-    <div class="cards__controls">
-      <div class="cards__arrows">
-        <button class="cards__btn cards__btn--prev" type="button" data-prev aria-label="Vorherige Referenz">{{ m.icon('arrow') }}</button>
-        <button class="cards__btn" type="button" data-next aria-label="Nächste Referenz">{{ m.icon('arrow') }}</button>
-      </div>
-      <a class="link" href="{{ url('galerie.html') }}">{{ H.references_cta }}</a>
-    </div>
-  </div>
-  <div class="cards__wrapper" data-cards-wrapper>
-    <div class="cards__track" data-track>
-      {% for p in c.projects %}{% set im = M.projects[loop.index0] %}
-      <a class="card" href="{{ url('galerie.html') }}#gaerten" data-cta-trigger="main" data-cta-label="Zur Galerie">
-        <div class="card__image">
-          {{ pic(im.src, alt=im.alt, ratio='392/588', focus=im.focus, sizes='(max-width: 1000px) 84vw, 27vw', widths=(640, 1000)) }}
-        </div>
-        <div class="card__content">
-          <div class="card__content-top"><span class="card__label">Referenz</span><span class="card__meta">{{ '%02d'|format(loop.index) }}</span></div>
-          <h3 class="title-medium">{{ p.title }}</h3>
-          <p class="p-md card__excerpt">{{ p.short }}</p>
-          <span class="card__more">{{ m.more('Zur Galerie') }}</span>
-        </div>
-      </a>
-      {% endfor %}
-      {% for s in [S['treppenanlagen'], S['hangbefestigung-mauerbau']] %}
-      <a class="card" href="{{ url(s.url) }}" data-cta-trigger="main" data-cta-label="{{ s.name }} entdecken">
-        <div class="card__image">
-          {{ pic(s.media.images[0].src, alt=s.media.images[0].alt, ratio='392/588', focus=s.media.images[0].focus, sizes='(max-width: 1000px) 84vw, 27vw', widths=(640, 1000)) }}
-        </div>
-        <div class="card__content">
-          <div class="card__content-top"><span class="card__label">Leistung</span><span class="card__meta">{{ '%02d'|format(loop.index + c.projects|length) }}</span></div>
-          <h3 class="title-medium">{{ s.name }}</h3>
-          <p class="p-md card__excerpt">{{ s.teaser }}</p>
-          <span class="card__more">{{ m.more() }}</span>
-        </div>
-      </a>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
 {# ================================================================ WUNSCHGARTEN #}
 <section class="wish">
   <h2 class="title" data-scrub-reveal>{{ H.wish.title_html|safe }}</h2>
@@ -312,32 +262,4 @@
   </div>
 </section>
 
-{# ================================================================ GALERIE (vertical cards) #}
-<section class="cards cards--gallery" data-carousel aria-label="Galerie">
-  <div class="cards__top">
-    <h2 class="heading" data-scrub-reveal>{{ H.gallery_title_html|safe }}</h2>
-    <div class="cards__controls">
-      <div class="cards__arrows">
-        <button class="cards__btn cards__btn--prev" type="button" data-prev aria-label="Zurück">{{ m.icon('arrow') }}</button>
-        <button class="cards__btn" type="button" data-next aria-label="Weiter">{{ m.icon('arrow') }}</button>
-      </div>
-      <a class="link" href="{{ url('galerie.html') }}">{{ H.gallery_cta }}</a>
-    </div>
-  </div>
-  <div class="cards__wrapper" data-cards-wrapper>
-    <div class="cards__track" data-track>
-      {% for g in M.gallery_cards %}
-      <a class="card card--vertical" href="{{ url('galerie.html') }}#{{ g.cat }}" data-cta-trigger="main" data-cta-label="Bilder ansehen">
-        <div class="card__image">
-          {{ pic(g.src, alt=g.alt, ratio='425/440', focus=g.focus, sizes='(max-width: 700px) 84vw, 24vw', widths=(640, 900)) }}
-        </div>
-        <div class="card__content">
-          <div class="card__content-top"><span class="card__label">Galerie</span><span class="card__meta">{{ g.count }} Fotos</span></div>
-          <h3 class="title-medium">{{ g.name }}</h3>
-        </div>
-      </a>
-      {% endfor %}
-    </div>
-  </div>
-</section>
 {% endblock %}

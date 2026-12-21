@@ -293,7 +293,7 @@
     const target = hero || pageHero;
     if (!target) return;
     const media = $(".hero__media, .page-hero__media", target);
-    const inner = media ? $("video, img", media) : null;
+    const inner = media ? ($(".hero__slides", media) || $("video, img", media)) : null;
     const title = $("[data-text-reveal]", target);
     const fades = $$("[data-hero-fade]", target);
     if (reduce) { if (title) gsap.set(title, { visibility: "visible" }); gsap.set(fades, { autoAlpha: 1 }); return; }
@@ -548,6 +548,27 @@
     window.addEventListener("load", () => ScrollTrigger.refresh());
   }
 
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+
+/* ------------------------------------------------------------ hero slideshow
+   Startseite: 5 Drive-Fotos, jedes ca. 2 s sichtbar, dann weiche Überblendung. */
+(function () {
+  "use strict";
+  function init() {
+    var wrap = document.querySelector("[data-hero-slides]");
+    if (!wrap) return;
+    var slides = Array.prototype.slice.call(wrap.querySelectorAll(".hero__slide"));
+    if (slides.length < 2) return;
+    var i = 0;
+    setInterval(function () {
+      if (document.hidden) return;
+      slides[i].classList.remove("is-active");
+      i = (i + 1) % slides.length;
+      slides[i].classList.add("is-active");
+    }, 3000);
+  }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
