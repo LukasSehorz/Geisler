@@ -821,19 +821,19 @@
       },
       "images": [
         {
-          "src": "drive:PXL_20260917_143555801.jpg",
-          "alt": "Gepflegte Rasenfläche mit Trittplatten vor dem Gartenhaus",
-          "focus": [
-            0.45,
-            0.65
-          ]
-        },
-        {
           "src": "drive:PXL_20260917_144351498.jpg",
           "alt": "Rasenfläche mit Natursteinplatte",
           "focus": [
             0.5,
             0.5
+          ]
+        },
+        {
+          "src": "drive:PXL_20260917_143555801.jpg",
+          "alt": "Gepflegte Rasenfläche mit Trittplatten vor dem Gartenhaus",
+          "focus": [
+            0.45,
+            0.65
           ]
         }
       ],
@@ -911,19 +911,19 @@
       },
       "images": [
         {
-          "src": "drive:PXL_20260925_191852427.NIGHT.jpg",
-          "alt": "Beleuchtetes Gartenhaus mit Gräsern bei Nacht",
-          "focus": [
-            0.5,
-            0.55
-          ]
-        },
-        {
           "src": "drive:PXL_20260925_233652526.jpg",
           "alt": "Beleuchteter Pool und Garten bei Nacht",
           "focus": [
             0.55,
             0.6
+          ]
+        },
+        {
+          "src": "drive:PXL_20260925_191852427.NIGHT.jpg",
+          "alt": "Beleuchtetes Gartenhaus mit Gräsern bei Nacht",
+          "focus": [
+            0.5,
+            0.55
           ]
         }
       ],
