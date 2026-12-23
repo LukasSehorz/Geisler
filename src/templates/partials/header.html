@@ -9,10 +9,13 @@
 ] %}
 <header class="header" data-header>
   <div class="header__inner">
+    <div class="header__brand">
     <a class="header__logo" href="{{ url('index.html') }}" aria-label="Gartengestaltung Geißler – zur Startseite">
       <img class="header__logo-img header__logo-img--light" src="{{ asset('img/brand/logo-light-840.png') }}" alt="" width="840" height="468" aria-hidden="true">
       <img class="header__logo-img header__logo-img--dark" src="{{ asset('img/brand/logo-color-840.png') }}" alt="Gartengestaltung Geißler – Inh. Opolka &amp; Weis" width="840" height="468">
     </a>
+    <a class="header__insta" href="{{ company.instagram }}" target="_blank" rel="noopener" aria-label="Gartengestaltung Geißler auf Instagram (öffnet in neuem Tab)" title="Instagram">{{ m.icon('instagram') }}</a>
+    </div>
 
     <nav class="header__nav" aria-label="Hauptnavigation">
       <ul class="nav">

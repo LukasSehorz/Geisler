@@ -27,6 +27,7 @@ SOURCES = {
     "gen": ROOT / "_gen",
     "gal": ROOT / "_research" / "geissler" / "img",
     "drive": ROOT / "_research" / "drive_all",
+    "crop": ROOT / "_research" / "drive_crops",  # Ausschnitte aus Drive-Fotos (z. B. ohne Hund)
     "site": OUT / "assets" / "img",
 }
 
@@ -214,6 +215,7 @@ def build():
             owners="Inh. Opolka & Weis", street="Elsavastraße 3", zip="63863", city="Eschau",
             phone="09374 / 2124", phone_href="tel:+4993742124", fax="09374 / 7309",
             email="info@gartengestaltung-geissler.de",
+            instagram="https://www.instagram.com/opolka_weis/",
             maps="https://www.google.com/maps/search/?api=1&query=Elsavastra%C3%9Fe+3%2C+63863+Eschau",
         ),
         year=2026,

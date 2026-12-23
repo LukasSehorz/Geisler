@@ -47,11 +47,11 @@
         ]
       },
       {
-        "src": "drive:PXL_20260923_110741063.jpg",
-        "alt": "Gepflegte Rasenfläche vor dem Gartenhaus",
+        "src": "crop:PXL_20230706_070829695_maehroboter.jpg",
+        "alt": "Mähroboter auf seiner Ladestation am Rasen",
         "focus": [
-          0.5,
-          0.6
+          0.46,
+          0.5
         ]
       }
     ],
@@ -205,10 +205,10 @@
         ]
       },
       "tile": {
-        "src": "drive:PXL_20260917_143555801.jpg",
-        "alt": "Gepflegter Rasen mit Trittplatten, Beeten und Gartenhaus",
+        "src": "drive:PXL_20260917_144317824.jpg",
+        "alt": "Gepflegter Garten mit Gräsern, Beeten und sattgrünem Rasen",
         "focus": [
-          0.45,
+          0.5,
           0.6
         ]
       },
@@ -231,10 +231,10 @@
         }
       ],
       "feature": {
-        "src": "drive:PXL_20260917_144317824.jpg",
-        "alt": "Gepflegte Beete mit Gräsern vor dem Rasen",
+        "src": "drive:PXL_20260917_143703549.jpg",
+        "alt": "Gepflegte Beete und dichter Rasen mit blühendem Zierlauch",
         "focus": [
-          0.5,
+          0.6,
           0.6
         ]
       },
@@ -293,11 +293,11 @@
           ]
         },
         {
-          "src": "drive:PXL_20260917_142651369.jpg",
-          "alt": "Neue Bepflanzung mit Verbene und Gräsern vor dem Gartenhaus",
+          "src": "drive:PXL_20260917_144317824.jpg",
+          "alt": "Neu bepflanztes Beet mit Gräsern und Zierlauch",
           "focus": [
             0.5,
-            0.6
+            0.75
           ]
         },
         {
@@ -320,20 +320,20 @@
         ]
       },
       "tile": {
-        "src": "drive:PXL_20260917_144310354.jpg",
-        "alt": "Wasserschale aus Naturstein im Rasen",
+        "src": "drive:PXL_20260917_142628161.jpg",
+        "alt": "Quellstein aus Naturstein im Staudenbeet",
         "focus": [
-          0.5,
-          0.6
+          0.3,
+          0.55
         ]
       },
       "images": [
         {
-          "src": "drive:PXL_20260917_144310354.jpg",
-          "alt": "Wasserschale aus Naturstein im Rasen",
+          "src": "gal:galerie_teichanlagen_wasserelemente__ie6f8f1aededff682.jpg",
+          "alt": "Wasserlauf aus Naturstein mit kleinen Kaskaden",
           "focus": [
             0.5,
-            0.6
+            0.5
           ]
         },
         {
@@ -346,64 +346,91 @@
         }
       ],
       "feature": {
-        "src": "drive:PXL_20260917_143638960.jpg",
-        "alt": "Wasserschale aus Naturstein im neu angelegten Garten",
+        "src": "gal:galerie_teichanlagen_wasserelemente__ib6a700d535657f12.jpg",
+        "alt": "Wasserbecken aus Cortenstahl mit Wasserfall an einer Natursteinmauer",
         "focus": [
-          0.45,
-          0.6
+          0.5,
+          0.5
         ]
       },
       "slider": []
     },
     "dachbegruenung-regenwassernutzung": {
       "hero": {
-        "src": "drive:PXL_20240530_180105568.MP.jpg",
-        "alt": "Kiesflächen und Beete im Vorgarten, in denen Regenwasser versickern kann",
+        "src": "gal:galerie_dachbegruenung_wasserspeicher__i7a6c9bb8e5a9b951.jpg",
+        "alt": "Frisch bepflanzte Dachbegrünung auf einem Flachdach",
         "focus": [
-          0.4,
+          0.5,
           0.6
         ]
       },
       "tile": {
-        "src": "drive:PXL_20260917_134801305.jpg",
-        "alt": "Mitarbeiter setzt eine Entwässerungsrinne",
+        "src": "gal:galerie_dachbegruenung_wasserspeicher__i7a6c9bb8e5a9b951.jpg",
+        "alt": "Frisch bepflanzte Dachbegrünung auf einem Flachdach",
+        "focus": [
+          0.45,
+          0.6
+        ]
+      },
+      "images": [
+        {
+          "src": "gal:dienstleistungen__iec261e977009dd4a.jpg",
+          "alt": "Mitarbeiter verlegt das Speichervlies für eine Dachbegrünung",
+          "focus": [
+            0.25,
+            0.5
+          ]
+        },
+        {
+          "src": "gal:galerie_dachbegruenung_wasserspeicher__ida048c3fb05cf1fc.jpg",
+          "alt": "Bagger setzt eine Zisterne für Regenwasser ein",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "landscape": true
+        }
+      ],
+      "feature": {
+        "src": "crop:alte_webseite_carport_gruendach.jpg",
+        "alt": "Begrüntes Carportdach neben Pflanzkübeln aus Cortenstahl",
         "focus": [
           0.5,
           0.5
         ]
       },
-      "images": [
+      "slider": [],
+      "small": [
         {
-          "src": "drive:PXL_20260917_134801305.jpg",
-          "alt": "Mitarbeiter setzt eine Entwässerungsrinne",
+          "src": "gal:galerie_dachbegruenung_wasserspeicher__i5998098cece7122b.jpg",
+          "alt": "Gartenhaus mit begrüntem Dach",
           "focus": [
             0.5,
             0.5
           ]
         },
         {
-          "src": "drive:PXL_20250625_171853538.MP.jpg",
-          "alt": "Kiesfläche, in der Regenwasser versickern kann",
+          "src": "gal:galerie_dachbegruenung_wasserspeicher__ifae412c3c809db06.jpg",
+          "alt": "Sedum und Gräser auf einer bewachsenen Dachbegrünung",
           "focus": [
-            0.6,
-            0.6
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "src": "gal:galerie_dachbegruenung_wasserspeicher__i24ae49c222539795.jpg",
+          "alt": "Dachgarten mit Sedumfläche und Pflanzbeeten",
+          "focus": [
+            0.5,
+            0.5
           ]
         }
-      ],
-      "feature": {
-        "src": "drive:PXL_20240530_180144916.MP.jpg",
-        "alt": "Kiesbeet mit Zierlauch und Lavendel",
-        "focus": [
-          0.5,
-          0.6
-        ]
-      },
-      "slider": []
+      ]
     },
     "rasen": {
       "hero": {
-        "src": "drive:PXL_20260917_142611045.jpg",
-        "alt": "Neuer Rasen mit geschwungener Kante, Liege und Treppe",
+        "src": "drive:PXL_20260917_111846257.jpg",
+        "alt": "Mitarbeiter verlegen Fertigrasen",
         "focus": [
           0.5,
           0.6
@@ -430,7 +457,7 @@
           "src": "drive:IMG-20260908-WA0019.jpg",
           "alt": "Mitarbeiter verlegt Fertigrasen am Pool",
           "focus": [
-            0.45,
+            0.1,
             0.6
           ]
         }
@@ -445,8 +472,8 @@
       },
       "slider": [
         {
-          "src": "drive:PXL_20260917_144401993.jpg",
-          "alt": "Holzliege auf dem neuen Rasen vor dem Gartenhaus",
+          "src": "drive:PXL_20260917_142611045.jpg",
+          "alt": "Neuer Rasen mit geschwungener Kante, Liege und Treppe",
           "focus": [
             0.5,
             0.6
@@ -481,8 +508,8 @@
       },
       "images": [
         {
-          "src": "drive:PXL_20240530_180112306.MP.jpg",
-          "alt": "Gepflasterter Vorgartenweg mit Kiesbeeten",
+          "src": "drive:PXL_20260917_144417996.jpg",
+          "alt": "Weg aus großformatigen Betonplatten neben einer Holzwand",
           "focus": [
             0.5,
             0.6
@@ -490,18 +517,18 @@
         },
         {
           "src": "drive:PXL_20260917_142934885.jpg",
-          "alt": "Plattenbelag und Holzdeck vor dem Gartenhaus",
+          "alt": "Gepflasterte Fläche neben Holzterrasse und Treppe",
           "focus": [
-            0.5,
+            0.1,
             0.6
           ]
         }
       ],
       "feature": {
-        "src": "drive:IMG-20230502-WA0000.jpg",
-        "alt": "Pflasterfläche mit Blockstufen und Staudenbeet",
+        "src": "drive:20191104_160556.jpg",
+        "alt": "Terrasse aus großformatigen Betonplatten mit Pflastereinfassung",
         "focus": [
-          0.5,
+          0.45,
           0.6
         ]
       },
@@ -526,48 +553,73 @@
     },
     "sichtschutz-zaeune": {
       "hero": {
-        "src": "drive:PXL_20260917_143424248.jpg",
-        "alt": "Sichtschutzwand aus Holzlatten an der Terrasse",
+        "src": "gal:galerie_sichtschutz_zaun__i18d39194c32be562.jpg",
+        "alt": "Sichtschutzwand aus Gabionen und Holzelementen",
         "focus": [
-          0.35,
-          0.5
+          0.5,
+          0.55
         ]
       },
       "tile": {
-        "src": "drive:PXL_20260917_143424248.jpg",
-        "alt": "Sichtschutzwand aus Holzlatten an der Terrasse",
+        "src": "drive:20190625_095726.jpg",
+        "alt": "Sichtschutz aus Holzlamellen auf Pflanzkübeln an einem Gartenweg",
         "focus": [
-          0.35,
+          0.62,
           0.5
         ]
       },
       "images": [
         {
-          "src": "drive:PXL_20240530_180105568.MP.jpg",
-          "alt": "Vorgarten mit Metallzaun und Holzschuppen",
+          "src": "gal:galerie_sichtschutz_zaun__i5aaad0abda77a802.jpg",
+          "alt": "Dunkler Sichtschutzzaun hinter einem Beet mit Buchskugeln",
           "focus": [
-            0.6,
-            0.5
+            0.5,
+            0.4
           ]
         },
         {
-          "src": "drive:PXL_20260917_144417996.jpg",
-          "alt": "Holzwand als Sichtschutz neben einem Plattenweg",
+          "src": "gal:galerie_sichtschutz_zaun__i2bdb6a7ffdb4198a.jpg",
+          "alt": "Mitarbeiter baut einen Sichtschutz aus Naturstein und Cortenstahl",
           "focus": [
-            0.3,
+            0.8,
             0.5
           ]
         }
       ],
       "feature": {
-        "src": "drive:PXL_20230713_075858813.jpg",
-        "alt": "Hecke als Sichtschutz über einer Stützmauer",
+        "src": "gal:dienstleistungen__ia7d915c82f272bf2.jpg",
+        "alt": "Mitarbeiter befüllen eine Gabionenwand mit Holzelement",
         "focus": [
-          0.5,
-          0.6
+          0.32,
+          0.5
         ]
       },
-      "slider": []
+      "slider": [
+        {
+          "src": "gal:galerie_sichtschutz_zaun__iae6b02aad88abcae.jpg",
+          "alt": "Sitzplatz mit Sonnensegel und Gabionenwand als Sichtschutz",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "src": "gal:galerie_hangsicherung_mauerbau__ia0e959923f49a21d.jpg",
+          "alt": "Metallzaun auf einer Natursteinmauer entlang der Straße",
+          "focus": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "src": "gal:galerie_sichtschutz_zaun__i50fbc725907fc8c6.jpg",
+          "alt": "Gabionen als Sichtschutz hinter einem bepflanzten Beet",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
     },
     "bagger-erdarbeiten": {
       "hero": {
@@ -582,25 +634,25 @@
         "src": "drive:PXL_20230706_070859402.jpg",
         "alt": "Bagger setzt ein schweres Element auf der Baustelle",
         "focus": [
-          0.5,
+          0.8,
           0.5
         ]
       },
       "images": [
         {
-          "src": "drive:PXL_20240228_130609862.jpg",
-          "alt": "Minibagger bei Erdarbeiten",
+          "src": "drive:20190917_123502.jpg",
+          "alt": "Mitarbeiter hebt mit dem Minibagger Erde aus",
           "focus": [
-            0.5,
-            0.55
+            0.42,
+            0.5
           ]
         },
         {
-          "src": "drive:PXL_20240228_130603467.jpg",
-          "alt": "Bagger versetzt Natursteinblöcke",
+          "src": "crop:PXL_20260708_134339908_bagger.jpg",
+          "alt": "Bagger an einem Erdhügel bei Aushubarbeiten",
           "focus": [
-            0.5,
-            0.55
+            0.55,
+            0.6
           ]
         }
       ],
@@ -633,18 +685,18 @@
       },
       "images": [
         {
-          "src": "drive:PXL_20240228_083059785.jpg",
-          "alt": "Neue Natursteinmauer entlang eines Weges",
+          "src": "crop:PXL_20240228_083059785_mauer.jpg",
+          "alt": "Neue Natursteinmauer mit Kieshinterfüllung stützt ein Beet",
           "focus": [
-            0.5,
-            0.6
+            0.45,
+            0.5
           ]
         },
         {
-          "src": "drive:PXL_20260917_134801305.jpg",
-          "alt": "Mitarbeiter arbeitet an einer Natursteinverblendung",
+          "src": "drive:20191008_143758.jpg",
+          "alt": "Trockenmauer aus Sandstein während der Bauphase am Hang",
           "focus": [
-            0.5,
+            0.35,
             0.5
           ]
         }
@@ -655,15 +707,16 @@
         "focus": [
           0.55,
           0.5
-        ]
+        ],
+        "zoom_top": true
       },
       "slider": [
         {
-          "src": "drive:PXL_20240228_130603467.jpg",
-          "alt": "Bagger versetzt Natursteinblöcke",
+          "src": "drive:20191017_171210.jpg",
+          "alt": "Trockenmauer aus Sandstein sichert den Hang an einer Terrasse",
           "focus": [
             0.5,
-            0.6
+            0.55
           ]
         },
         {
@@ -712,7 +765,7 @@
         }
       ],
       "feature": {
-        "src": "drive:PXL_20260923_120548133.jpg",
+        "src": "crop:PXL_20260923_120548133_treppe.jpg",
         "alt": "Blockstufen mit Kies und Handlauf",
         "focus": [
           0.5,
@@ -812,11 +865,11 @@
         ]
       },
       "tile": {
-        "src": "drive:PXL_20260917_143543368.jpg",
-        "alt": "Gepflegte Rasenfläche mit Trittplatten und Zierlauch",
+        "src": "crop:PXL_20230706_070829695_maehroboter.jpg",
+        "alt": "Mähroboter auf seiner Ladestation am Rasen",
         "focus": [
-          0.5,
-          0.6
+          0.46,
+          0.5
         ]
       },
       "images": [
@@ -829,53 +882,53 @@
           ]
         },
         {
-          "src": "drive:PXL_20260917_143555801.jpg",
-          "alt": "Gepflegte Rasenfläche mit Trittplatten vor dem Gartenhaus",
+          "src": "drive:PXL_20260917_143543368.jpg",
+          "alt": "Gepflegte Rasenfläche mit Trittplatten und Verbene",
           "focus": [
-            0.45,
-            0.65
+            0.5,
+            0.6
           ]
         }
       ],
       "feature": {
-        "src": "drive:PXL_20260917_144401993.jpg",
-        "alt": "Holzliege auf dem gepflegten Rasen",
+        "src": "crop:PXL_20230706_070829695_maehroboter.jpg",
+        "alt": "Mähroboter auf seiner Ladestation am Rasen",
         "focus": [
-          0.5,
-          0.6
+          0.46,
+          0.5
         ]
       },
       "slider": []
     },
     "bewaesserung": {
       "hero": {
-        "src": "drive:PXL_20230616_101738077.jpg",
-        "alt": "Präriebepflanzung mit Stauden und Gräsern",
+        "src": "drive:20190625_192321.jpg",
+        "alt": "Versenkregner bewässert eine Rasenfläche",
         "focus": [
           0.5,
-          0.6
+          0.78
         ]
       },
       "tile": {
-        "src": "drive:PXL_20230616_101609574.jpg",
-        "alt": "Blühendes Staudenbeet",
+        "src": "drive:20190625_192321.jpg",
+        "alt": "Versenkregner bewässert eine Rasenfläche",
         "focus": [
           0.5,
-          0.6
+          1
         ]
       },
       "images": [
         {
-          "src": "drive:PXL_20230603_185700810-EFFECTS.jpg",
-          "alt": "Zierlauch im Staudenbeet",
+          "src": "drive:PXL_20230616_101609574.jpg",
+          "alt": "Üppig blühendes Staudenbeet",
           "focus": [
             0.5,
             0.6
           ]
         },
         {
-          "src": "drive:PXL_20260917_142651369.jpg",
-          "alt": "Frisch gepflanztes Staudenbeet",
+          "src": "drive:PXL_20260917_143828083.jpg",
+          "alt": "Gräser und Stauden neben dem Rasen",
           "focus": [
             0.5,
             0.6
@@ -883,10 +936,10 @@
         }
       ],
       "feature": {
-        "src": "drive:PXL_20260917_143828083.jpg",
-        "alt": "Gräser und Stauden neben dem Rasen",
+        "src": "drive:PXL_20230616_101738077.jpg",
+        "alt": "Blühende Bepflanzung mit Stauden und Gräsern",
         "focus": [
-          0.5,
+          0.6,
           0.6
         ]
       },
@@ -902,11 +955,11 @@
         ]
       },
       "tile": {
-        "src": "drive:PXL_20260925_233658107.jpg",
-        "alt": "Pool und Garten mit Beleuchtung bei Nacht",
+        "src": "drive:PXL_20230818_222856217.jpg",
+        "alt": "Angestrahlte Gräser und Hortensien bei Nacht",
         "focus": [
-          0.62,
-          0.6
+          0.8,
+          0.5
         ]
       },
       "images": [
@@ -928,11 +981,11 @@
         }
       ],
       "feature": {
-        "src": "drive:PXL_20260925_233658107.jpg",
-        "alt": "Pool und Garten mit Beleuchtung bei Nacht",
+        "src": "crop:PXL_20230818_222911888_licht.jpg",
+        "alt": "Beleuchteter Garten mit angestrahlten Gräsern und Hortensien",
         "focus": [
-          0.62,
-          0.6
+          0.4,
+          0.5
         ]
       },
       "slider": []
@@ -964,11 +1017,11 @@
       ]
     },
     "contact": {
-      "src": "drive:PXL_20260914_144759312.jpg",
-      "alt": "Gartenhaus mit Holzliege und frischer Bepflanzung",
+      "src": "drive:PXL_20260917_143213343.jpg",
+      "alt": "Fertig angelegter Garten mit Treppe, Gräsern und Gartenhaus",
       "focus": [
         0.5,
-        0.6
+        0.55
       ]
     },
     "about": {
